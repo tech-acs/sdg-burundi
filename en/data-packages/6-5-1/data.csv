@@ -1,0 +1,16 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD,108,PT,2025-03-21T00:00:00,2023,32
+2020,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD,108,PT,2025-03-21T00:00:00,2023,47
+2023,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD,108,PT,2025-03-21T00:00:00,2023,48
+2017,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_EE,108,PT,2024-05-08T00:00:00,2023,40
+2020,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_EE,108,PT,2024-05-08T00:00:00,2023,50
+2023,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_EE,108,PT,2024-05-08T00:00:00,2023,57
+2017,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_FI,108,PT,2024-05-08T00:00:00,2023,24
+2020,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_FI,108,PT,2024-05-08T00:00:00,2023,33
+2023,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_FI,108,PT,2024-05-08T00:00:00,2023,33
+2017,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_IP,108,PT,2024-05-08T00:00:00,2023,31
+2020,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_IP,108,PT,2024-05-08T00:00:00,2023,56
+2023,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_IP,108,PT,2024-05-08T00:00:00,2023,56
+2017,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_MI,108,PT,2024-05-08T00:00:00,2023,33
+2020,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_MI,108,PT,2024-05-08T00:00:00,2023,48
+2023,A,0,Directorate of Water Resources and Forests,ER_H2O_IWRMD_MI,108,PT,2024-05-08T00:00:00,2023,46

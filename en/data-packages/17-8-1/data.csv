@@ -1,0 +1,31 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2000,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,0.1
+2001,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,0.1
+2002,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,0.1
+2003,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,0.2
+2004,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,0.3
+2005,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,0.5
+2006,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,0.7
+2007,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,0.7
+2008,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,0.8
+2009,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,0.9
+2010,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,1.0
+2011,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,1.1
+2012,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,1.2
+2013,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,1.3
+2014,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,1.0
+2015,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,2.0
+2016,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,2.2
+2017,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,2.7
+2018,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,4.0
+2019,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,6.1
+2020,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,9.2
+2021,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,11.0
+2022,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,11.0
+2023,A,0,ITU estimate.,IT_USE_II99,108,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older.,11.1
+2013,A,0,Institut de Statistiques et d'tudes Economiques,IT_USE_II99,108,F,PT,2025-03-08T00:00:00,2017,Aged 5 and older.,0.9
+2014,A,0,Institut de Statistiques et d'tudes Economiques,IT_USE_II99,108,F,PT,2025-03-08T00:00:00,2017,Aged 5 and older.,0.7
+2017,A,0,Institut de Statistiques et d'tudes Economiques,IT_USE_II99,108,F,PT,2025-03-08T00:00:00,2017,Aged 5 and older.,1.5
+2013,A,0,Institut de Statistiques et d'tudes Economiques,IT_USE_II99,108,M,PT,2025-03-08T00:00:00,2017,Aged 5 and older.,1.7
+2014,A,0,Institut de Statistiques et d'tudes Economiques,IT_USE_II99,108,M,PT,2025-03-08T00:00:00,2017,Aged 5 and older.,1.4
+2017,A,0,Institut de Statistiques et d'tudes Economiques,IT_USE_II99,108,M,PT,2025-03-08T00:00:00,2017,Aged 5 and older.,3.9
